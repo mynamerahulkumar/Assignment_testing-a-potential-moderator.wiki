@@ -108,3 +108,8 @@ plt.title('Scatterplot for the Association Between Urban Rate and Internet Use R
 print(scat1)
 
 Axes(0.125,0.125;0.775x0.775)
+
+#EXPLANATION
+Assocation between Urbanrate and internetUseRate depend on the income of people.It is applicable in medium income people.
+But Low income countries ,UrbanRate and internetUseRate are independent of each other.
+Similarly High income countries ,UrbanRate and internetUseRate are independent of each other.
