@@ -92,22 +92,6 @@ association between urbanrate and internetuserate for Middle income countries
 association between urbanrate and internetuserate for High income countries
 (0.089473773632878936, 0.55888890553585524)
       
-__main__:19: FutureWarning: convert_objects is deprecated.  Use the data-type specific converters pd.to_datetime, pd.to_timedelta and pd.to_numeric.
-__main__:20: FutureWarning: convert_objects is deprecated.  Use the data-type specific converters pd.to_datetime, pd.to_timedelta and pd.to_numeric.
-__main__:21: FutureWarning: convert_objects is deprecated.  Use the data-type specific converters pd.to_datetime, pd.to_timedelta and pd.to_numeric.
-__main__:37: SettingWithCopyWarning: 
-A value is trying to be set on a copy of a slice from a DataFrame.
-Try using .loc[row_indexer,col_indexer] = value instead
-
-See the caveats in the documentation: http://pandas.pydata.org/pandas-docs/stable/indexing.html#indexing-view-versus-copy
-
-scat1=seaborn.regplot(x="urbanrate",y="internetuserate",data=sub1)
-plt.xlabel("Urban Rate")
-plt.ylabel('Internet Use Rate')
-plt.title('Scatterplot for the Association Between Urban Rate and Internet Use Rate for Low income countries')
-print(scat1)
-
-Axes(0.125,0.125;0.775x0.775)
 
 #EXPLANATION
 Assocation between Urbanrate and internetUseRate depend on the income of people.It is applicable in medium income people.
