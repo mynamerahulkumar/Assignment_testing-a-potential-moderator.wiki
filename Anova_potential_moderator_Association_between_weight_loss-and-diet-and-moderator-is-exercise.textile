@@ -34,21 +34,21 @@ plt.xlabel('Diet Type')
 plt.ylabel('Mean Weight Loss in pounds')
 
 
-sub2=data[(data['Exercise']=='Cardio')]
-sub3=data[(data['Exercise']=='Weights')]
+sub2=data[(data['Exercise']=='JUMPING')]
+sub3=data[(data['Exercise']=='PUSHUP')]
 
-print ('association between diet and weight loss for those using Cardio exercise')
+print ('association between diet and weight loss for those using JUMPING exercise')
 model2 = smf.ols(formula='WeightLoss ~ C(Diet)', data=sub2).fit()
 print (model2.summary())
 
-print ('association between diet and weight loss for those using Weights exercise')
+print ('association between diet and weight loss for those using PUSHUP exercise')
 model3 = smf.ols(formula='WeightLoss ~ C(Diet)', data=sub3).fit()
 print (model3.summary())
 
-print ("means for WeightLoss by Diet A vs. B  for CARDIO")
+print ("means for WeightLoss by Diet A vs. B  for JUMPING")
 m3= sub2.groupby('Diet').mean()
 print (m3)
-print ("Means for WeightLoss by Diet A vs. B for WEIGHTS")
+print ("Means for WeightLoss by Diet A vs. B for PUSHUP")
 m4 = sub3.groupby('Diet').mean()
 print (m4)
 
@@ -79,14 +79,17 @@ Kurtosis:                       2.101   Cond. No.                         2.62
 
 Warnings:
 [1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
-means for WeightLoss by Diet A vs. B
+means for WeightLoss by Diet A vs. B  for JUMPING
       WeightLoss
 Diet            
-A         14.655
-B          9.320
-standard deviation for mean WeightLoss by Diet A vs. B
+A          20.50
+B           7.11
+Means for WeightLoss by Diet A vs. B for PUSHUP
       WeightLoss
 Diet            
-A       6.302086
-B       2.779360
-``
+A           8.81
+B          11.53
+#EXPLANATION
+Association between weight loss and diet is also dependent on the type of exercise done by the people.
+If the person is doing JUMPING his weight will decrease more when he is doing diet A then Diet B.
+If the person is doing pushup more then his weight will decrease more when he is doing diet B then Diet A.
